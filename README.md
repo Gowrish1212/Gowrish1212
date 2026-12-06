@@ -1,7 +1,7 @@
 # Hi, I'm Gowrish Shenoy 👋
 
-**BCA (Cloud Computing) Graduate / Student | Aspiring Cloud & DevOps Engineer**  
-📍 Mangaluru, India | ✉️ gowrishshenoy2005@gmail.com | [LinkedIn](https://linkedin.com)
+**BCA (Cloud Computing) | Aspiring Cloud & DevOps Engineer** 
+📍 Mangaluru, India | ✉️ gowrishshenoy2005@gmail.com 
 
 ---
 
