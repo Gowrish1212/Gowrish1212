@@ -6,23 +6,25 @@
 
 ### ⚡ Tech Stack & Focus
 
-* **Cloud & DevOps:** AWS (EC2, RDS, S3, Lambda, EventBridge, CloudWatch, SNS, IAM, VPC), Nginx, PM2, Linux, Git, GitHub
-* **Languages & Web:** Node.js, Express, Python, Java, C++, PostgreSQL, SQL, Flask, HTML/CSS, JavaScript
-* **Core Academics:** Operating Systems, Computer Networks, DBMS, Data Structures
+- **Cloud & DevOps:** AWS (EC2, ALB, Auto Scaling, RDS, S3, ECR, Lambda, EventBridge, CloudWatch, SNS, IAM, SSM, VPC), Terraform, Docker, Nginx, PM2, Linux, Git, GitHub
+- **Languages & Web:** Python, Flask, Node.js, Express, Java, C++, MySQL, PostgreSQL, SQL, HTML/CSS, JavaScript
+- **Core Academics:** Operating Systems, Computer Networks, DBMS, Data Structures
 
 ---
 
 ### 🛠️ Featured Cloud Projects
 
-* **[smart-placement-portal](https://github.com/Gowrish1212/smart-placement-portal)**  
+- **[aws-scalable-ecommerce](https://github.com/Gowrish1212/aws-scalable-ecommerce)**  
+  Multi-AZ containerized e-commerce platform (Python Flask, MySQL 8.0, Docker) provisioned on AWS via Terraform with an ALB, Auto Scaling Group, private RDS, ECR, S3, and SSM.
+
+- **[smart-placement-portal](https://github.com/Gowrish1212/smart-placement-portal)**  
   3-tier campus recruitment web application deployed on AWS (EC2, Nginx, PM2, Node.js, private VPC RDS PostgreSQL, and private S3 with Pre-Signed URLs).
 
-* **[aws-cloudwatch-website-monitor](https://github.com/Gowrish1212/aws-cloudwatch-website-monitor)**  
+- **[aws-cloudwatch-website-monitor](https://github.com/Gowrish1212/aws-cloudwatch-website-monitor)**  
   Serverless automated uptime monitor built with AWS Lambda, EventBridge, CloudWatch metrics, and SNS email alerts.
 
-* **[aws-s3-cloud-storage](https://github.com/Gowrish1212/aws-s3-cloud-storage)**  
+- **[aws-s3-cloud-storage](https://github.com/Gowrish1212/aws-s3-cloud-storage)**  
   Web-based cloud file storage dashboard powered by Python Flask and AWS Boto3 SDK.
-
 ---
 
 <p align="left">
