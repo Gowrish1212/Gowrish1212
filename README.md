@@ -12,6 +12,14 @@
 
 ---
 
+### 🏅 AWS Training & Certifications
+
+- **AWS Cloud Quest: Cloud Practitioner** — [View Certificate](https://github.com/Gowrish1212/aws-skill-builder-certifications/blob/main/aws-cloud-quest-cloud-practitioner.png) | [Verify Badge](https://www.credly.com/badges/0cf689cd-2cb8-4f9e-af39-2710f7591af9/public_url)
+- **AWS Cloud Quest: Generative AI Practitioner** — [View Certificate](https://github.com/Gowrish1212/aws-skill-builder-certifications/blob/main/aws-cloud-quest-generative-ai-practitioner.png) | [Verify Badge](https://www.credly.com/badges/b4b2ef5f-06a2-4ee5-bd4b-983d9eda7cae/public_url)
+- **Fundamentals of Machine Learning and Artificial Intelligence (AWS Skill Builder)** — [View Certificate](https://github.com/Gowrish1212/aws-skill-builder-certifications/blob/main/aws-fundamentals-of-ml-and-ai.png)
+
+---
+
 ### 🛠️ Featured Cloud Projects
 
 - **[aws-scalable-ecommerce](https://github.com/Gowrish1212/aws-scalable-ecommerce)**  
@@ -25,6 +33,7 @@
 
 - **[aws-s3-cloud-storage](https://github.com/Gowrish1212/aws-s3-cloud-storage)**  
   Web-based cloud file storage dashboard powered by Python Flask and AWS Boto3 SDK.
+
 ---
 
 <p align="left">
