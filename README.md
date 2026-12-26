@@ -45,8 +45,8 @@
   8-DOF bio-mimetic quadruped robot powered by an ESP32 microcontroller and PCA9685 16-channel PWM driver, featuring dual-rail isolated power and wireless control over a local Wi-Fi web interface. Built during the EMBRACE technical research internship at NITK Surathkal (in collaboration with Robosoft Technologies).
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gowrish1212&show_icons=true&theme=tokyonight" alt="Gowrish Shenoy's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowrish1212&layout=compact&theme=tokyonight" alt="Most Used Languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Gowrish1212&show_icons=true&theme=tokyonight" alt="Gowrish Shenoy's GitHub Stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowrish1212&layout=compact&theme=tokyonight" alt="Most Used Languages" height="170" />
 </p>
 
 
