@@ -22,6 +22,9 @@
 
 ### 🛠️ Featured Cloud Projects
 
+- **[aws-serverless-expense-ai](https://github.com/Gowrish1212/aws-serverless-expense-ai)**  
+  Full-stack serverless expense management and AI analytics platform deployed on AWS (`ap-south-1`) via Terraform and GitHub Actions using S3, CloudFront, Cognito, API Gateway, 5 Python 3.12 Lambda functions, DynamoDB, CloudWatch, and Bedrock/Gemini AI insights.
+
 - **[aws-scalable-ecommerce](https://github.com/Gowrish1212/aws-scalable-ecommerce)**  
   Multi-AZ containerized e-commerce platform (Python Flask, MySQL 8.0, Docker) provisioned on AWS via Terraform with an ALB, Auto Scaling Group, private RDS, ECR, S3, and SSM.
 
@@ -36,10 +39,15 @@
 
 ---
 
+### 🤖 IoT Project
+
+- **[minikame-robot](https://github.com/Gowrish1212/minikame-robot)**  
+  8-DOF bio-mimetic quadruped robot powered by an ESP32 microcontroller and PCA9685 16-channel PWM driver, featuring dual-rail isolated power and wireless control over a local Wi-Fi web interface. Built during the EMBRACE technical research internship at NITK Surathkal (in collaboration with Robosoft Technologies).
+
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=Gowrish1212&show_icons=true&theme=tokyonight" alt="Gowrish Shenoy's GitHub Stats" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowrish1212&layout=compact&theme=tokyonight" alt="Most Used Languages" height="170" />
 </p>
 
 
-below featured cloud projects i also want to add this project and below i want to add minikame under the heading iot project
+
