@@ -44,6 +44,9 @@
 - **[minikame-robot](https://github.com/Gowrish1212/minikame-robot)**  
   8-DOF bio-mimetic quadruped robot powered by an ESP32 microcontroller and PCA9685 16-channel PWM driver, featuring dual-rail isolated power and wireless control over a local Wi-Fi web interface. Built during the EMBRACE technical research internship at NITK Surathkal (in collaboration with Robosoft Technologies).
 
+* [**spotmicro-aws-iot**](https://github.com/Gowrish1212/spotmicro-aws-iot) *(In Progress)*
+  12-DOF quadruped robot dog powered by an Arduino Mega and 12 MG996R servos, integrated with AWS IoT Core, Lambda, DynamoDB, SNS, S3, and CloudWatch for real-time telemetry, battery/status alerts, and remote control.
+
 <p align="left">
   <img src="https://github-stats-extended.vercel.app/api?username=Gowrish1212&show_icons=true&theme=tokyonight" alt="Gowrish Shenoy's GitHub Stats" height="170" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Gowrish1212&layout=compact&theme=tokyonight" alt="Most Used Languages" height="170" />
